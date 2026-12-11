@@ -1,0 +1,7 @@
+# Data files: download them (see README), never commit them
+data/
+*.csv
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
