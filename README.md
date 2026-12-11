@@ -16,6 +16,8 @@ Then Restart & Run All. In Google Colab the notebook reads the file from Google 
 
 **Commits** (`git log --oneline`)
 ```
-d4e5f6a add gitignore
-b7c8d9e add requirements
-a1b2c3d add evaluation notebook```
+d5016c8 README FILE
+259fae0 add gitignore
+b8d50de add requirements.
+ef2df5a complete notebook with comments
+```
